@@ -38,6 +38,11 @@ dependencies:
   supabase_flutter: ^2.12.4
   solar_icons: 0.0.5
   flutter_animate: ^4.5.0
+  bloc: ^8.1.4
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  image_picker: ^1.1.2
+  intl: ^0.20.2
 
 
 dev_dependencies:

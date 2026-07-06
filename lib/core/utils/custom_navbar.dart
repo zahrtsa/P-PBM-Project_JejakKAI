@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:solar_icons/solar_icons.dart'; // Import standar solar_icons
-import '../../../constants/app_colors.dart'; // Sesuaikan path AppColors-mu
+import 'package:jejakkai/global_libraries.dart';
 
 class CustomNavBar extends StatelessWidget {
   final int currentIndex;
@@ -31,7 +30,6 @@ class CustomNavBar extends StatelessWidget {
       ),
       child: SafeArea(
         child: Padding(
-          // PERBAIKAN VERTICAL: Dibungkus dengan EdgeInsets.symmetric agar tidak eror
           padding: const EdgeInsets.symmetric(vertical: 12),
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceAround,
